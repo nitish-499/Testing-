@@ -1,0 +1,1983 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="LifeCare Pathology Lab & Dental Clinic - Advanced diagnostics and premium dental care. Book appointments online, view lab packages, and get expert care.">
+<meta name="keywords" content="pathology lab, dental clinic, blood test, dental treatment, health checkup, teeth whitening, root canal">
+<title>LifeCare Diagnostics & Dental | Premium Healthcare</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --primary: #0057B8;
+  --primary-dark: #003d8a;
+  --primary-light: #e8f1fb;
+  --accent: #00C2CB;
+  --accent2: #FF6B35;
+  --white: #ffffff;
+  --off-white: #f8fbff;
+  --gray: #6b7a99;
+  --dark: #0d1b3e;
+  --card-shadow: 0 8px 40px rgba(0,87,184,0.10);
+  --transition: 0.35s cubic-bezier(.4,0,.2,1);
+}
+
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--dark);
+  background: var(--white);
+  overflow-x: hidden;
+}
+
+/* EMERGENCY BANNER */
+.emergency-banner {
+  background: linear-gradient(90deg, #c0392b 0%, #e74c3c 100%);
+  color: #fff;
+  text-align: center;
+  padding: 10px 20px;
+  font-size: 13.5px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  z-index: 1000;
+  position: relative;
+}
+.emergency-banner a { color: #fff; font-weight: 700; text-decoration: underline; }
+.emergency-banner span { margin: 0 12px; opacity: .6; }
+
+/* NAVBAR */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: rgba(255,255,255,0.97);
+  backdrop-filter: blur(14px);
+  border-bottom: 1.5px solid rgba(0,87,184,0.09);
+  box-shadow: 0 2px 20px rgba(0,87,184,0.07);
+  transition: var(--transition);
+}
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  height: 70px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+.logo-icon {
+  width: 44px; height: 44px;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px;
+  box-shadow: 0 4px 14px rgba(0,87,184,0.3);
+}
+.logo-text .brand { font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 700; color: var(--primary); line-height: 1; }
+.logo-text .tagline { font-size: 10px; color: var(--gray); letter-spacing: 1.5px; text-transform: uppercase; }
+.nav-links { display: flex; gap: 6px; align-items: center; list-style: none; }
+.nav-links a {
+  text-decoration: none;
+  color: var(--dark);
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: var(--transition);
+}
+.nav-links a:hover { background: var(--primary-light); color: var(--primary); }
+.nav-cta {
+  background: var(--primary) !important;
+  color: var(--white) !important;
+  padding: 10px 20px !important;
+  border-radius: 10px !important;
+  font-weight: 600 !important;
+  box-shadow: 0 4px 14px rgba(0,87,184,0.3);
+}
+.nav-cta:hover { background: var(--primary-dark) !important; transform: translateY(-1px); }
+.hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 8px; border: none; background: none; }
+.hamburger span { display: block; width: 24px; height: 2px; background: var(--dark); border-radius: 2px; transition: var(--transition); }
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: var(--white);
+  z-index: 1000;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a { font-size: 24px; font-weight: 600; color: var(--dark); text-decoration: none; font-family: 'Playfair Display', serif; }
+.mobile-close { position: absolute; top: 24px; right: 24px; font-size: 30px; cursor: pointer; color: var(--dark); background: none; border: none; }
+
+/* HERO */
+.hero {
+  background: linear-gradient(120deg, #e8f1fb 0%, #f0f8ff 50%, #e0f7fa 100%);
+  min-height: 88vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  padding: 40px 24px;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -80px; right: -100px;
+  width: 600px; height: 600px;
+  background: radial-gradient(circle, rgba(0,194,203,0.15) 0%, transparent 70%);
+  border-radius: 50%;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: -100px; left: -80px;
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(0,87,184,0.10) 0%, transparent 70%);
+  border-radius: 50%;
+}
+.hero-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(0,87,184,0.1);
+  color: var(--primary);
+  border: 1.5px solid rgba(0,87,184,0.2);
+  padding: 6px 16px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 22px;
+  animation: fadeDown 0.6s ease both;
+}
+.hero-badge::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); animation: pulse 1.5s infinite; }
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(34px, 5vw, 54px);
+  line-height: 1.15;
+  color: var(--dark);
+  margin-bottom: 20px;
+  animation: fadeUp 0.7s 0.1s ease both;
+}
+.hero h1 span { color: var(--primary); }
+.hero p {
+  font-size: 17px;
+  color: var(--gray);
+  line-height: 1.75;
+  margin-bottom: 34px;
+  max-width: 480px;
+  animation: fadeUp 0.7s 0.2s ease both;
+}
+.hero-btns {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  animation: fadeUp 0.7s 0.3s ease both;
+}
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: var(--white);
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 6px 20px rgba(0,87,184,0.35);
+  transition: var(--transition);
+  border: none;
+  cursor: pointer;
+}
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(0,87,184,0.45); }
+.btn-outline {
+  background: var(--white);
+  color: var(--primary);
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 2px solid var(--primary);
+  transition: var(--transition);
+  cursor: pointer;
+}
+.btn-outline:hover { background: var(--primary-light); transform: translateY(-2px); }
+.btn-green {
+  background: linear-gradient(135deg, #25D366, #128C7E);
+  color: var(--white);
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 6px 20px rgba(37,211,102,0.3);
+  transition: var(--transition);
+  border: none;
+  cursor: pointer;
+}
+.btn-green:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(37,211,102,0.4); }
+.hero-image {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  animation: fadeRight 0.8s 0.2s ease both;
+}
+.hero-img-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 460px;
+}
+.hero-img-bg {
+  width: 380px;
+  height: 460px;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+  border-radius: 40px 100px 40px 100px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0,87,184,0.35);
+}
+.hero-img-bg::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 50%;
+  background: linear-gradient(to top, rgba(0,0,0,0.2), transparent);
+}
+.doctor-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255,255,255,0.9);
+  font-size: 90px;
+}
+.hero-card {
+  position: absolute;
+  background: var(--white);
+  border-radius: 16px;
+  padding: 14px 18px;
+  box-shadow: var(--card-shadow);
+  font-size: 13px;
+}
+.hero-card-1 { bottom: 30px; left: -20px; }
+.hero-card-2 { top: 40px; right: -20px; }
+.hero-card .num { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 700; color: var(--primary); }
+.hero-card .label { color: var(--gray); font-size: 11px; }
+.hero-stars { color: #f39c12; font-size: 12px; }
+
+/* STATS */
+.stats {
+  background: var(--primary);
+  padding: 40px 24px;
+}
+.stats-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.stat-item {
+  text-align: center;
+  color: var(--white);
+  padding: 20px;
+}
+.stat-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.stat-label { font-size: 14px; opacity: 0.85; }
+
+/* SECTION STYLES */
+section { padding: 80px 24px; }
+.section-inner { max-width: 1200px; margin: 0 auto; }
+.section-tag {
+  display: inline-block;
+  background: var(--primary-light);
+  color: var(--primary);
+  padding: 5px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(28px, 4vw, 40px);
+  color: var(--dark);
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+.section-title span { color: var(--primary); }
+.section-sub { font-size: 16px; color: var(--gray); max-width: 580px; line-height: 1.7; }
+.section-header { margin-bottom: 52px; }
+.section-header.center { text-align: center; }
+.section-header.center .section-sub { margin: 0 auto; }
+
+/* ABOUT */
+.about { background: var(--off-white); }
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+.about-img {
+  position: relative;
+  border-radius: 28px;
+  overflow: hidden;
+  height: 440px;
+  background: linear-gradient(135deg, var(--primary-light), #e0f7fa);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.about-img-inner {
+  font-size: 100px;
+  opacity: 0.6;
+}
+.about-points { display: flex; flex-direction: column; gap: 18px; margin: 30px 0; }
+.about-point {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px;
+  background: var(--white);
+  border-radius: 14px;
+  box-shadow: 0 2px 12px rgba(0,87,184,0.07);
+  transition: var(--transition);
+}
+.about-point:hover { transform: translateX(4px); box-shadow: var(--card-shadow); }
+.about-point-icon {
+  width: 44px; height: 44px;
+  background: var(--primary-light);
+  border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+.about-point h4 { font-size: 15px; font-weight: 600; margin-bottom: 4px; }
+.about-point p { font-size: 13px; color: var(--gray); }
+.cert-badges { display: flex; gap: 12px; flex-wrap: wrap; }
+.cert-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--white);
+  border: 1.5px solid rgba(0,87,184,0.15);
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+/* SERVICES */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+}
+.service-card {
+  background: var(--white);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: var(--card-shadow);
+  border: 1.5px solid rgba(0,87,184,0.07);
+  transition: var(--transition);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+.service-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  transform: scaleX(0);
+  transition: var(--transition);
+  transform-origin: left;
+}
+.service-card:hover { transform: translateY(-6px); box-shadow: 0 16px 50px rgba(0,87,184,0.18); }
+.service-card:hover::before { transform: scaleX(1); }
+.service-icon {
+  width: 58px; height: 58px;
+  border-radius: 16px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 28px;
+  margin-bottom: 18px;
+  background: var(--primary-light);
+  transition: var(--transition);
+}
+.service-card:hover .service-icon { background: var(--primary); }
+.service-card h3 { font-size: 17px; font-weight: 600; margin-bottom: 10px; }
+.service-card p { font-size: 13.5px; color: var(--gray); line-height: 1.65; }
+.service-price {
+  display: inline-block;
+  margin-top: 16px;
+  background: var(--primary-light);
+  color: var(--primary);
+  padding: 4px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* DENTAL */
+.dental { background: var(--off-white); }
+
+/* DOCTORS */
+.doctors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 28px;
+}
+.doctor-card {
+  background: var(--white);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: var(--card-shadow);
+  transition: var(--transition);
+}
+.doctor-card:hover { transform: translateY(-6px); box-shadow: 0 16px 50px rgba(0,87,184,0.18); }
+.doctor-img {
+  height: 220px;
+  background: linear-gradient(135deg, var(--primary-light), #e0f7fa);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 72px;
+  position: relative;
+  overflow: hidden;
+}
+.doctor-badge {
+  position: absolute;
+  top: 14px; right: 14px;
+  background: var(--primary);
+  color: var(--white);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+.doctor-info { padding: 22px; }
+.doctor-info h3 { font-family: 'Playfair Display', serif; font-size: 20px; margin-bottom: 4px; }
+.doctor-info .specialty { color: var(--accent); font-size: 13px; font-weight: 600; margin-bottom: 8px; }
+.doctor-info .exp { color: var(--gray); font-size: 13px; margin-bottom: 14px; }
+.doc-meta { display: flex; gap: 12px; flex-wrap: wrap; }
+.doc-meta span {
+  background: var(--primary-light);
+  color: var(--primary);
+  padding: 4px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* PACKAGES */
+.packages { background: var(--off-white); }
+.packages-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 28px;
+}
+.package-card {
+  background: var(--white);
+  border-radius: 22px;
+  padding: 34px 28px;
+  box-shadow: var(--card-shadow);
+  border: 2px solid transparent;
+  transition: var(--transition);
+  position: relative;
+}
+.package-card.featured {
+  border-color: var(--primary);
+  background: linear-gradient(135deg, #f0f7ff, var(--white));
+}
+.package-card:hover { border-color: var(--primary); transform: translateY(-4px); }
+.popular-badge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, var(--accent2), #e74c3c);
+  color: var(--white);
+  padding: 5px 20px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.package-icon { font-size: 40px; margin-bottom: 16px; }
+.package-card h3 { font-family: 'Playfair Display', serif; font-size: 22px; margin-bottom: 8px; }
+.package-card .desc { font-size: 13px; color: var(--gray); margin-bottom: 22px; }
+.package-price {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--primary);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+.package-price .old {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--gray);
+  text-decoration: line-through;
+  margin-left: 8px;
+}
+.package-price .currency { font-size: 20px; vertical-align: super; }
+.package-tests {
+  list-style: none;
+  margin: 18px 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.package-tests li {
+  font-size: 13.5px;
+  color: var(--gray);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.package-tests li::before {
+  content: '✓';
+  color: var(--primary);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+/* GALLERY */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}
+.gallery-item {
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  height: 200px;
+  background: linear-gradient(135deg, var(--primary-light), #e0f7fa);
+  cursor: pointer;
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.gallery-item:hover { transform: scale(1.03); box-shadow: 0 12px 40px rgba(0,87,184,0.2); }
+.gallery-item .emoji { font-size: 40px; margin-bottom: 10px; }
+.gallery-item .gal-label { font-size: 13px; font-weight: 600; color: var(--primary); }
+.gallery-item .gal-sub { font-size: 11px; color: var(--gray); }
+.gallery-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.gallery-badge.before { background: rgba(231,76,60,0.15); color: #c0392b; }
+.gallery-badge.after { background: rgba(0,87,184,0.12); color: var(--primary); }
+
+/* TESTIMONIALS */
+.testimonials { background: var(--off-white); }
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+.testimonial-card {
+  background: var(--white);
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: var(--card-shadow);
+  transition: var(--transition);
+  position: relative;
+}
+.testimonial-card:hover { transform: translateY(-4px); }
+.testimonial-card::before {
+  content: '"';
+  position: absolute;
+  top: -10px; left: 20px;
+  font-family: 'Playfair Display', serif;
+  font-size: 80px;
+  color: var(--primary);
+  opacity: 0.15;
+  line-height: 1;
+}
+.stars { color: #f39c12; margin-bottom: 14px; font-size: 15px; }
+.testimonial-text { font-size: 14.5px; color: var(--gray); line-height: 1.7; margin-bottom: 20px; }
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.author-avatar {
+  width: 46px; height: 46px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  display: flex; align-items: center; justify-content: center;
+  color: var(--white);
+  font-size: 18px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.author-name { font-weight: 600; font-size: 14px; }
+.author-role { font-size: 12px; color: var(--gray); }
+
+/* GOOGLE REVIEWS */
+.google-review-section { background: var(--primary); padding: 50px 24px; }
+.google-review-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.grating { color: var(--white); }
+.grating .score { font-family: 'Playfair Display', serif; font-size: 60px; font-weight: 700; line-height: 1; }
+.grating .stars-big { font-size: 28px; color: #f39c12; margin: 4px 0; }
+.grating p { opacity: 0.8; font-size: 14px; }
+.google-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.google-chip {
+  background: rgba(255,255,255,0.12);
+  border: 1.5px solid rgba(255,255,255,0.2);
+  color: var(--white);
+  padding: 10px 18px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* APPOINTMENT FORM */
+.appointment { background: var(--off-white); }
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+.form-card {
+  background: var(--white);
+  border-radius: 24px;
+  padding: 40px;
+  box-shadow: var(--card-shadow);
+}
+.form-card h3 { font-family: 'Playfair Display', serif; font-size: 26px; margin-bottom: 8px; }
+.form-card p { font-size: 14px; color: var(--gray); margin-bottom: 28px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.form-group { margin-bottom: 16px; }
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--dark);
+  margin-bottom: 6px;
+}
+.form-group input, .form-group select, .form-group textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1.5px solid rgba(0,87,184,0.15);
+  border-radius: 10px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  color: var(--dark);
+  background: var(--off-white);
+  outline: none;
+  transition: var(--transition);
+}
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+  border-color: var(--primary);
+  background: var(--white);
+  box-shadow: 0 0 0 3px rgba(0,87,184,0.1);
+}
+.form-group textarea { resize: vertical; min-height: 100px; }
+.appt-info { display: flex; flex-direction: column; gap: 20px; }
+.appt-info-card {
+  background: var(--white);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: var(--card-shadow);
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+.appt-info-icon {
+  width: 48px; height: 48px;
+  background: var(--primary-light);
+  border-radius: 14px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+.appt-info-card h4 { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
+.appt-info-card p { font-size: 13px; color: var(--gray); line-height: 1.6; }
+
+/* FAQ */
+.faq-list { display: flex; flex-direction: column; gap: 14px; max-width: 780px; margin: 0 auto; }
+.faq-item {
+  background: var(--white);
+  border-radius: 16px;
+  box-shadow: var(--card-shadow);
+  overflow: hidden;
+}
+.faq-q {
+  padding: 20px 24px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  user-select: none;
+}
+.faq-q::after {
+  content: '+';
+  font-size: 22px;
+  color: var(--primary);
+  flex-shrink: 0;
+  transition: var(--transition);
+}
+.faq-item.open .faq-q::after { content: '−'; }
+.faq-a {
+  max-height: 0;
+  overflow: hidden;
+  font-size: 14px;
+  color: var(--gray);
+  line-height: 1.7;
+  transition: max-height 0.4s ease, padding 0.3s ease;
+  padding: 0 24px;
+}
+.faq-item.open .faq-a { max-height: 200px; padding: 0 24px 20px; }
+
+/* MAP */
+.map-section { background: var(--off-white); }
+.map-wrap {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 30px;
+  align-items: stretch;
+}
+.map-info { display: flex; flex-direction: column; gap: 16px; }
+.map-card {
+  background: var(--white);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: var(--card-shadow);
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+.map-card-icon {
+  width: 44px; height: 44px;
+  background: var(--primary-light);
+  border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+.map-card h4 { font-size: 13px; font-weight: 700; color: var(--gray); text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 4px; }
+.map-card p { font-size: 14px; font-weight: 500; line-height: 1.6; }
+.map-embed {
+  border-radius: 22px;
+  overflow: hidden;
+  height: 380px;
+  background: linear-gradient(135deg, var(--primary-light), #e0f7fa);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: var(--card-shadow);
+  cursor: pointer;
+  transition: var(--transition);
+  text-decoration: none;
+  color: var(--dark);
+}
+.map-embed:hover { box-shadow: 0 16px 50px rgba(0,87,184,0.2); }
+.map-embed .map-icon { font-size: 56px; }
+.map-embed p { font-size: 16px; font-weight: 600; color: var(--primary); }
+.map-embed small { font-size: 13px; color: var(--gray); }
+
+/* CONTACT FORM */
+.contact { background: var(--primary); padding: 80px 24px; }
+.contact-inner {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+.contact-inner .section-tag { background: rgba(255,255,255,0.15); color: var(--white); }
+.contact-inner .section-title { color: var(--white); }
+.contact-inner .section-sub { color: rgba(255,255,255,0.75); margin-bottom: 36px; }
+.contact-form-card {
+  background: var(--white);
+  border-radius: 24px;
+  padding: 40px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+  text-align: left;
+}
+
+/* FOOTER */
+footer {
+  background: var(--dark);
+  color: rgba(255,255,255,0.8);
+  padding: 60px 24px 20px;
+}
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+.footer-brand .brand-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  color: var(--white);
+  margin-bottom: 6px;
+}
+.footer-brand .brand-tag { font-size: 12px; color: rgba(255,255,255,0.45); letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 16px; }
+.footer-brand p { font-size: 13.5px; line-height: 1.7; color: rgba(255,255,255,0.6); margin-bottom: 20px; }
+.social-links { display: flex; gap: 10px; }
+.social-link {
+  width: 38px; height: 38px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.08);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 17px;
+  transition: var(--transition);
+  text-decoration: none;
+}
+.social-link:hover { background: var(--primary); }
+.footer-col h4 { color: var(--white); font-size: 15px; font-weight: 600; margin-bottom: 16px; }
+.footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.footer-col ul li a {
+  text-decoration: none;
+  font-size: 13.5px;
+  color: rgba(255,255,255,0.6);
+  transition: var(--transition);
+}
+.footer-col ul li a:hover { color: var(--accent); }
+.footer-col .hours-item { font-size: 13px; color: rgba(255,255,255,0.6); padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,0.07); }
+.footer-col .hours-item span { color: var(--white); font-weight: 600; float: right; }
+.footer-bottom {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 13px;
+  color: rgba(255,255,255,0.4);
+}
+.footer-bottom a { color: rgba(255,255,255,0.5); text-decoration: none; }
+
+/* FLOATING BUTTONS */
+.whatsapp-float {
+  position: fixed;
+  bottom: 90px;
+  right: 24px;
+  width: 56px; height: 56px;
+  background: #25D366;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 26px;
+  box-shadow: 0 6px 24px rgba(37,211,102,0.5);
+  z-index: 998;
+  text-decoration: none;
+  transition: var(--transition);
+  animation: bounce 2s infinite;
+}
+.whatsapp-float:hover { transform: scale(1.1); }
+.call-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 56px; height: 56px;
+  background: var(--primary);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px;
+  box-shadow: 0 6px 24px rgba(0,87,184,0.45);
+  z-index: 998;
+  text-decoration: none;
+  transition: var(--transition);
+}
+.call-float:hover { background: var(--primary-dark); transform: scale(1.1); }
+
+/* MOBILE BOTTOM BAR */
+.mobile-bar {
+  display: none;
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  background: var(--white);
+  border-top: 1.5px solid rgba(0,87,184,0.1);
+  padding: 10px 16px;
+  z-index: 999;
+  justify-content: space-around;
+  box-shadow: 0 -4px 20px rgba(0,0,0,0.1);
+}
+.mobile-bar a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 10px;
+  transition: var(--transition);
+}
+.mobile-bar a.call { color: var(--white); background: var(--primary); }
+.mobile-bar a.whatsapp { color: var(--white); background: #25D366; }
+.mobile-bar a.appt { color: var(--white); background: var(--accent2); }
+.mobile-bar a span { font-size: 18px; }
+
+/* ANIMATIONS */
+@keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fadeDown { from { opacity: 0; transform: translateY(-16px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fadeRight { from { opacity: 0; transform: translateX(30px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes pulse { 0%,100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.3); opacity: 0.7; } }
+@keyframes bounce { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+@keyframes countUp { from { opacity: 0; } to { opacity: 1; } }
+
+.reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* SUCCESS MESSAGE */
+.form-success {
+  display: none;
+  background: #e8f8ef;
+  border: 1.5px solid #27ae60;
+  color: #1e7e34;
+  padding: 14px 20px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 12px;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .hero-inner, .about-grid, .form-grid, .map-wrap { grid-template-columns: 1fr; gap: 36px; }
+  .hero-image { display: none; }
+  .footer-inner { grid-template-columns: 1fr 1fr; }
+  .stats-inner { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+  section { padding: 56px 16px; }
+  .mobile-bar { display: flex; }
+  .whatsapp-float, .call-float { display: none; }
+  .footer-inner { grid-template-columns: 1fr; gap: 28px; }
+  .form-row { grid-template-columns: 1fr; }
+  .doctors-grid, .packages-grid { grid-template-columns: 1fr; }
+  .services-grid { grid-template-columns: 1fr 1fr; }
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .testimonials-grid { grid-template-columns: 1fr; }
+  body { padding-bottom: 70px; }
+}
+@media (max-width: 480px) {
+  .services-grid { grid-template-columns: 1fr; }
+  .gallery-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- EMERGENCY BANNER -->
+<div class="emergency-banner">
+  🚨 <strong>24/7 Emergency Lab Services Available</strong> — Call Now: <a href="tel:+919876543210">+91 98765 43210</a> <span>|</span> Home Sample Collection: <a href="tel:+919876543211">+91 98765 43211</a>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="logo">
+      <div class="logo-icon">🏥</div>
+      <div class="logo-text">
+        <div class="brand">LifeCare</div>
+        <div class="tagline">Diagnostics & Dental</div>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#pathology">Lab Services</a></li>
+      <li><a href="#dental">Dental</a></li>
+      <li><a href="#packages">Packages</a></li>
+      <li><a href="#doctors">Doctors</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#appointment" class="nav-cta">Book Appointment</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" onclick="toggleMenu()">✕</button>
+  <a href="#about" onclick="toggleMenu()">About</a>
+  <a href="#pathology" onclick="toggleMenu()">Lab Services</a>
+  <a href="#dental" onclick="toggleMenu()">Dental</a>
+  <a href="#packages" onclick="toggleMenu()">Packages</a>
+  <a href="#doctors" onclick="toggleMenu()">Doctors</a>
+  <a href="#appointment" onclick="toggleMenu()">Book Appointment</a>
+  <a href="#contact" onclick="toggleMenu()">Contact</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge">✦ NABL Accredited Lab &amp; ISO Certified Clinic</div>
+      <h1>Advanced <span>Healthcare</span><br>You Can Trust</h1>
+      <p>State-of-the-art pathology diagnostics and premium dental care under one roof. Accurate results, compassionate care, and affordable treatment for your entire family.</p>
+      <div class="hero-btns">
+        <a href="tel:+919876543210" class="btn-primary">📞 Call Now</a>
+        <a href="#appointment" class="btn-outline">📅 Book Appointment</a>
+        <a href="https://wa.me/919876543210" class="btn-green" target="_blank">💬 WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="hero-img-wrap">
+        <div class="hero-img-bg">
+          <div class="doctor-placeholder">
+            <span>👨‍⚕️</span>
+          </div>
+        </div>
+        <div class="hero-card hero-card-1">
+          <div class="num">10,000+</div>
+          <div class="label">Happy Patients</div>
+          <div class="hero-stars">★★★★★</div>
+        </div>
+        <div class="hero-card hero-card-2">
+          <div class="num">4.9/5</div>
+          <div class="label">Google Rating</div>
+          <div class="hero-stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stats-inner">
+    <div class="stat-item reveal">
+      <div class="stat-num" data-target="10000">0</div>
+      <div class="stat-label">Happy Patients</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-num" data-target="15">0</div>
+      <div class="stat-label">Years Experience</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-num" data-target="200">0</div>
+      <div class="stat-label">Lab Tests Available</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-num" data-target="98">0</div>
+      <div class="stat-label">% Accuracy Rate</div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-img reveal">
+        <div class="about-img-inner">🏥</div>
+      </div>
+      <div class="reveal">
+        <div class="section-tag">About Us</div>
+        <h2 class="section-title">Your Trusted <span>Healthcare</span> Partner Since 2009</h2>
+        <p class="section-sub">LifeCare Diagnostics & Dental is a premier healthcare facility offering comprehensive pathology lab services and advanced dental treatments. We combine cutting-edge technology with compassionate care.</p>
+        <div class="about-points">
+          <div class="about-point">
+            <div class="about-point-icon">🔬</div>
+            <div>
+              <h4>Advanced Laboratory</h4>
+              <p>Equipped with fully automated analyzers for accurate, fast results within 4–6 hours.</p>
+            </div>
+          </div>
+          <div class="about-point">
+            <div class="about-point-icon">🦷</div>
+            <div>
+              <h4>Premium Dental Care</h4>
+              <p>Digital X-rays, painless treatments, and cosmetic dentistry by expert specialists.</p>
+            </div>
+          </div>
+          <div class="about-point">
+            <div class="about-point-icon">🏠</div>
+            <div>
+              <h4>Home Sample Collection</h4>
+              <p>Convenient sample collection at your doorstep across the city, 7 days a week.</p>
+            </div>
+          </div>
+        </div>
+        <div class="cert-badges">
+          <div class="cert-badge">✅ NABL Accredited</div>
+          <div class="cert-badge">✅ ISO 9001:2015</div>
+          <div class="cert-badge">✅ MCI Registered</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PATHOLOGY SERVICES -->
+<section id="pathology">
+  <div class="section-inner">
+    <div class="section-header center">
+      <div class="section-tag">Lab Services</div>
+      <h2 class="section-title">Pathology <span>Services</span></h2>
+      <p class="section-sub">Comprehensive diagnostic testing with the highest accuracy standards and fastest turnaround times.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon">🩸</div>
+        <h3>Complete Blood Count</h3>
+        <p>Comprehensive blood panel including RBC, WBC, platelets, hemoglobin, and differential counts.</p>
+        <span class="service-price">From ₹150</span>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🧪</div>
+        <h3>Biochemistry Tests</h3>
+        <p>Liver function, kidney function, lipid profile, blood glucose, and electrolyte panels.</p>
+        <span class="service-price">From ₹200</span>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🦠</div>
+        <h3>Microbiology & Culture</h3>
+        <p>Bacterial culture, sensitivity testing, fungal cultures, and parasite examinations.</p>
+        <span class="service-price">From ₹350</span>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🧬</div>
+        <h3>Hormone Profiling</h3>
+        <p>Thyroid panel (T3, T4, TSH), reproductive hormones, cortisol, and insulin levels.</p>
+        <span class="service-price">From ₹500</span>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🔍</div>
+        <h3>Serology & Immunology</h3>
+        <p>HIV, Hepatitis B & C, VDRL, Widal, RA factor, and autoimmune antibody tests.</p>
+        <span class="service-price">From ₹250</span>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">📊</div>
+        <h3>Cancer Markers</h3>
+        <p>PSA, CEA, AFP, CA-125, CA 19-9 and other tumor marker screening tests.</p>
+        <span class="service-price">From ₹800</span>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🧫</div>
+        <h3>Histopathology</h3>
+        <p>Tissue biopsy examination, FNAC, and cytology testing by qualified pathologists.</p>
+        <span class="service-price">From ₹600</span>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">💧</div>
+        <h3>Urine & Stool Analysis</h3>
+        <p>Complete urine examination, stool routine microscopy, occult blood, and ova & cyst.</p>
+        <span class="service-price">From ₹100</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DENTAL SERVICES -->
+<section class="dental" id="dental">
+  <div class="section-inner">
+    <div class="section-header center">
+      <div class="section-tag">Dental Care</div>
+      <h2 class="section-title">Premium <span>Dental</span> Services</h2>
+      <p class="section-sub">From routine checkups to advanced cosmetic dentistry — smile with confidence.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon">🦷</div>
+        <h3>Teeth Whitening</h3>
+        <p>Advanced laser whitening and professional bleaching for a radiant, bright smile.</p>
+        <span class="service-price">From ₹3,000</span>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">😁</div>
+        <h3>Dental Implants</h3>
+        <p>Permanent titanium implants with natural-looking ceramic crowns for missing teeth.</p>
+        <span class="service-price">From ₹18,000</span>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🔧</div>
+        <h3>Root Canal Treatment</h3>
+        <p>Painless single-sitting RCT using rotary endodontics and digital X-ray guidance.</p>
+        <span class="service-price">From ₹2,500</span>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">😬</div>
+        <h3>Braces & Aligners</h3>
+        <p>Metal, ceramic, and invisible Invisalign clear aligners for teeth straightening.</p>
+        <span class="service-price">From ₹15,000</span>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">👶</div>
+        <h3>Pediatric Dentistry</h3>
+        <p>Child-friendly dental care, fluoride treatment, sealants, and cavity prevention.</p>
+        <span class="service-price">From ₹500</span>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🎭</div>
+        <h3>Smile Makeover</h3>
+        <p>Complete cosmetic transformation with veneers, bonding, and gum contouring.</p>
+        <span class="service-price">From ₹25,000</span>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🧼</div>
+        <h3>Scaling & Cleaning</h3>
+        <p>Professional ultrasonic teeth cleaning, plaque removal, and gum disease treatment.</p>
+        <span class="service-price">From ₹800</span>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">👑</div>
+        <h3>Crowns & Bridges</h3>
+        <p>Zirconia and PFM crowns, cantilever and Maryland bridges for tooth restoration.</p>
+        <span class="service-price">From ₹5,000</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BEFORE & AFTER GALLERY -->
+<section id="gallery">
+  <div class="section-inner">
+    <div class="section-header center">
+      <div class="section-tag">Gallery</div>
+      <h2 class="section-title">Before & After <span>Transformations</span></h2>
+      <p class="section-sub">Real results from our real patients. See the difference expert dental care makes.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item reveal">
+        <div class="gallery-badge before">Before</div>
+        <div class="emoji">😬</div>
+        <div class="gal-label">Discolored Teeth</div>
+        <div class="gal-sub">Whitening Treatment</div>
+      </div>
+      <div class="gallery-item reveal">
+        <div class="gallery-badge after">After</div>
+        <div class="emoji">😁</div>
+        <div class="gal-label">Bright White Smile</div>
+        <div class="gal-sub">Whitening Treatment</div>
+      </div>
+      <div class="gallery-item reveal">
+        <div class="gallery-badge before">Before</div>
+        <div class="emoji">😟</div>
+        <div class="gal-label">Crooked Alignment</div>
+        <div class="gal-sub">Orthodontic Treatment</div>
+      </div>
+      <div class="gallery-item reveal">
+        <div class="gallery-badge after">After</div>
+        <div class="emoji">😊</div>
+        <div class="gal-label">Perfect Alignment</div>
+        <div class="gal-sub">Orthodontic Treatment</div>
+      </div>
+      <div class="gallery-item reveal">
+        <div class="gallery-badge before">Before</div>
+        <div class="emoji">😣</div>
+        <div class="gal-label">Missing Tooth</div>
+        <div class="gal-sub">Implant Procedure</div>
+      </div>
+      <div class="gallery-item reveal">
+        <div class="gallery-badge after">After</div>
+        <div class="emoji">😄</div>
+        <div class="gal-label">Natural Implant</div>
+        <div class="gal-sub">Implant Procedure</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LAB PACKAGES -->
+<section class="packages" id="packages">
+  <div class="section-inner">
+    <div class="section-header center">
+      <div class="section-tag">Health Packages</div>
+      <h2 class="section-title">Lab Test <span>Packages</span></h2>
+      <p class="section-sub">Comprehensive health screening packages at unbeatable prices. Stay ahead of your health.</p>
+    </div>
+    <div class="packages-grid">
+      <div class="package-card reveal">
+        <div class="package-icon">🌿</div>
+        <h3>Basic Health Check</h3>
+        <p class="desc">Essential screening for routine health monitoring</p>
+        <div class="package-price"><span class="currency">₹</span>499 <span class="old">₹999</span></div>
+        <ul class="package-tests">
+          <li>Complete Blood Count (CBC)</li>
+          <li>Blood Glucose (Fasting)</li>
+          <li>Urine Routine Examination</li>
+          <li>Lipid Profile</li>
+          <li>Liver Function Test</li>
+        </ul>
+        <a href="#appointment" class="btn-outline" style="width:100%;justify-content:center;text-align:center">Book Now</a>
+      </div>
+      <div class="package-card featured reveal">
+        <div class="popular-badge">⭐ Most Popular</div>
+        <div class="package-icon">💎</div>
+        <h3>Comprehensive Wellness</h3>
+        <p class="desc">Full-body checkup for complete health insights</p>
+        <div class="package-price"><span class="currency">₹</span>999 <span class="old">₹2,499</span></div>
+        <ul class="package-tests">
+          <li>All Basic Tests +</li>
+          <li>Thyroid Panel (T3, T4, TSH)</li>
+          <li>Kidney Function Test</li>
+          <li>HbA1c (Diabetes Check)</li>
+          <li>Vitamin B12 & D3</li>
+          <li>Chest X-Ray</li>
+          <li>ECG</li>
+        </ul>
+        <a href="#appointment" class="btn-primary" style="width:100%;justify-content:center;text-align:center">Book Now</a>
+      </div>
+      <div class="package-card reveal">
+        <div class="package-icon">👑</div>
+        <h3>Premium Executive</h3>
+        <p class="desc">Elite health screening for executives &amp; seniors</p>
+        <div class="package-price"><span class="currency">₹</span>1,999 <span class="old">₹4,999</span></div>
+        <ul class="package-tests">
+          <li>All Wellness Tests +</li>
+          <li>Hormone Panel (7 tests)</li>
+          <li>Cancer Markers (5 tests)</li>
+          <li>2D Echo Cardiogram</li>
+          <li>Ultrasound Abdomen</li>
+          <li>Bone Density Test</li>
+          <li>Eye &amp; Dental Checkup</li>
+          <li>Doctor Consultation</li>
+        </ul>
+        <a href="#appointment" class="btn-outline" style="width:100%;justify-content:center;text-align:center">Book Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOCTORS -->
+<section id="doctors">
+  <div class="section-inner">
+    <div class="section-header center">
+      <div class="section-tag">Our Team</div>
+      <h2 class="section-title">Meet Our <span>Specialist Doctors</span></h2>
+      <p class="section-sub">Experienced, board-certified specialists dedicated to your health and well-being.</p>
+    </div>
+    <div class="doctors-grid">
+      <div class="doctor-card reveal">
+        <div class="doctor-img">
+          <span>👨‍⚕️</span>
+          <div class="doctor-badge">Pathologist</div>
+        </div>
+        <div class="doctor-info">
+          <h3>Dr. Rajesh Sharma</h3>
+          <div class="specialty">Senior Pathologist & Lab Director</div>
+          <div class="exp">🎓 MBBS, MD Pathology — AIIMS Delhi</div>
+          <div class="doc-meta">
+            <span>15+ Yrs Exp</span>
+            <span>⭐ 4.9/5</span>
+            <span>Mon–Sat</span>
+          </div>
+        </div>
+      </div>
+      <div class="doctor-card reveal">
+        <div class="doctor-img">
+          <span>👩‍⚕️</span>
+          <div class="doctor-badge">Dentist</div>
+        </div>
+        <div class="doctor-info">
+          <h3>Dr. Priya Mehta</h3>
+          <div class="specialty">Cosmetic & Implant Dentist</div>
+          <div class="exp">🎓 BDS, MDS Prosthodontics — KGM Delhi</div>
+          <div class="doc-meta">
+            <span>12+ Yrs Exp</span>
+            <span>⭐ 5.0/5</span>
+            <span>Mon–Sat</span>
+          </div>
+        </div>
+      </div>
+      <div class="doctor-card reveal">
+        <div class="doctor-img">
+          <span>👨‍⚕️</span>
+          <div class="doctor-badge">Orthodontist</div>
+        </div>
+        <div class="doctor-info">
+          <h3>Dr. Amit Patel</h3>
+          <div class="specialty">Orthodontist & Aligners Specialist</div>
+          <div class="exp">🎓 BDS, MDS Orthodontics — Manipal</div>
+          <div class="doc-meta">
+            <span>10+ Yrs Exp</span>
+            <span>⭐ 4.8/5</span>
+            <span>Tue–Sun</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="section-inner">
+    <div class="section-header center">
+      <div class="section-tag">Patient Reviews</div>
+      <h2 class="section-title">What Our <span>Patients Say</span></h2>
+      <p class="section-sub">Trusted by thousands of patients across the city for exceptional healthcare.</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">The lab reports were ready within 4 hours and the quality is outstanding. Dr. Sharma personally explained all my test results. Home collection service was very convenient!</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">S</div>
+          <div>
+            <div class="author-name">Sunita Verma</div>
+            <div class="author-role">Lab Patient • Google Review</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">Dr. Priya did my teeth whitening and the results are amazing! My teeth are 5 shades whiter. The clinic is very clean, staff is friendly, and pricing is transparent.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">R</div>
+          <div>
+            <div class="author-name">Ravi Kapoor</div>
+            <div class="author-role">Dental Patient • Google Review</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">I had a root canal which I was very scared of, but Dr. Priya made it completely painless. The entire team is professional and caring. Highly recommend LifeCare!</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">A</div>
+          <div>
+            <div class="author-name">Anjali Singh</div>
+            <div class="author-role">Dental Patient • Google Review</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">Booked the Executive Health Package. Everything was smooth — from sample collection to detailed report. Doctor consultation was very informative. Worth every rupee!</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">M</div>
+          <div>
+            <div class="author-name">Mohan Gupta</div>
+            <div class="author-role">Health Package Patient</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">Got invisible aligners from Dr. Amit. 14 months treatment and my smile is transformed completely! He was very patient explaining each step and the progress tracking was excellent.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">P</div>
+          <div>
+            <div class="author-name">Pooja Sharma</div>
+            <div class="author-role">Orthodontic Patient</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">My daughter was terrified of dentists but the pediatric team at LifeCare made her feel completely at ease. Now she actually looks forward to her dental visits!</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">N</div>
+          <div>
+            <div class="author-name">Neha Joshi</div>
+            <div class="author-role">Parent • Pediatric Patient</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GOOGLE REVIEW SECTION -->
+<div class="google-review-section">
+  <div class="google-review-inner">
+    <div class="grating">
+      <div class="score">4.9</div>
+      <div class="stars-big">★★★★★</div>
+      <p>Based on 1,247 Google Reviews</p>
+    </div>
+    <div class="google-chips">
+      <div class="google-chip">🏆 Best Lab in City 2024</div>
+      <div class="google-chip">✅ Verified NABL Lab</div>
+      <div class="google-chip">⚡ Reports in 4 Hours</div>
+      <div class="google-chip">🏠 Home Collection</div>
+      <div class="google-chip">💰 Affordable Prices</div>
+      <div class="google-chip">👨‍⚕️ Expert Doctors</div>
+    </div>
+    <a href="https://g.page/r/your-google-link" target="_blank" class="btn-outline" style="color:white;border-color:rgba(255,255,255,0.4)">⭐ Write a Review</a>
+  </div>
+</div>
+
+<!-- APPOINTMENT FORM -->
+<section class="appointment" id="appointment">
+  <div class="section-inner">
+    <div class="form-grid">
+      <div class="form-card reveal">
+        <h3>📅 Book an Appointment</h3>
+        <p>Fill the form and we'll confirm your slot within 30 minutes.</p>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name *</label>
+            <input type="text" placeholder="Your full name" id="apptName">
+          </div>
+          <div class="form-group">
+            <label>Mobile Number *</label>
+            <input type="tel" placeholder="+91 98765 43210" id="apptPhone">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="your@email.com" id="apptEmail">
+          </div>
+          <div class="form-group">
+            <label>Preferred Date *</label>
+            <input type="date" id="apptDate">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Service Type *</label>
+            <select id="apptService">
+              <option value="">Select Service</option>
+              <optgroup label="Pathology">
+                <option>Blood Tests</option>
+                <option>Health Package</option>
+                <option>Home Sample Collection</option>
+                <option>Cancer Markers</option>
+                <option>Hormone Tests</option>
+              </optgroup>
+              <optgroup label="Dental">
+                <option>General Checkup</option>
+                <option>Teeth Whitening</option>
+                <option>Root Canal</option>
+                <option>Dental Implant</option>
+                <option>Braces / Aligners</option>
+                <option>Smile Makeover</option>
+              </optgroup>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Preferred Time *</label>
+            <select id="apptTime">
+              <option value="">Select Time</option>
+              <option>9:00 AM – 10:00 AM</option>
+              <option>10:00 AM – 11:00 AM</option>
+              <option>11:00 AM – 12:00 PM</option>
+              <option>12:00 PM – 1:00 PM</option>
+              <option>2:00 PM – 3:00 PM</option>
+              <option>3:00 PM – 4:00 PM</option>
+              <option>4:00 PM – 5:00 PM</option>
+              <option>5:00 PM – 6:00 PM</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Additional Message</label>
+          <textarea placeholder="Any specific concerns or requests..." id="apptMessage"></textarea>
+        </div>
+        <button class="btn-primary" onclick="submitAppointment()" style="width:100%;justify-content:center">📅 Confirm Appointment</button>
+        <div class="form-success" id="apptSuccess">✅ Appointment booked! We will call you within 30 minutes to confirm your slot.</div>
+      </div>
+      <div class="appt-info reveal">
+        <div class="appt-info-card">
+          <div class="appt-info-icon">⏰</div>
+          <div>
+            <h4>Working Hours</h4>
+            <p>Monday – Saturday: 8:00 AM – 8:00 PM<br>Sunday: 9:00 AM – 2:00 PM<br>Lab: Open 24/7 for Emergencies</p>
+          </div>
+        </div>
+        <div class="appt-info-card">
+          <div class="appt-info-icon">📍</div>
+          <div>
+            <h4>Location</h4>
+            <p>123, Healthcare Plaza, Near City Hospital,<br>Sector 14, New Delhi – 110001</p>
+          </div>
+        </div>
+        <div class="appt-info-card">
+          <div class="appt-info-icon">📞</div>
+          <div>
+            <h4>Contact Numbers</h4>
+            <p>Reception: <strong>+91 98765 43210</strong><br>Lab: <strong>+91 98765 43211</strong><br>Dental: <strong>+91 98765 43212</strong></p>
+          </div>
+        </div>
+        <div class="appt-info-card">
+          <div class="appt-info-icon">💳</div>
+          <div>
+            <h4>Accepted Insurance</h4>
+            <p>Star Health, HDFC Ergo, Religare, Bajaj Allianz, New India, Mediclaim &amp; more</p>
+          </div>
+        </div>
+        <div class="appt-info-card">
+          <div class="appt-info-icon">🏠</div>
+          <div>
+            <h4>Home Collection</h4>
+            <p>Available daily 6:00 AM – 10:00 AM<br>Free collection above ₹500 bill value<br>Results via WhatsApp &amp; Email</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="section-inner">
+    <div class="section-header center">
+      <div class="section-tag">FAQ</div>
+      <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+      <p class="section-sub">Everything you need to know about our services.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">How quickly are lab reports ready?</div>
+        <div class="faq-a">Most routine tests are ready within 4–6 hours. Special tests like culture, FNAC, and histopathology take 24–72 hours. Reports are sent instantly on WhatsApp and email.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Do you offer home sample collection?</div>
+        <div class="faq-a">Yes! We offer free home sample collection between 6:00 AM and 10:00 AM daily for orders above ₹500. Our trained phlebotomists will come to your doorstep.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Is root canal treatment painful?</div>
+        <div class="faq-a">With modern techniques and effective local anesthesia, root canal treatment is virtually painless. Our dentists use rotary endodontics which is faster and more comfortable.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">What is the cost of dental implants?</div>
+        <div class="faq-a">Dental implants start from ₹18,000 per tooth including the titanium implant, abutment, and ceramic crown. We offer EMI options with 0% interest for up to 12 months.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Do you accept health insurance?</div>
+        <div class="faq-a">Yes, we accept most major insurance providers including Star Health, HDFC Ergo, Religare, Bajaj Allianz, and government mediclaim policies for lab tests and dental procedures.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">How long does teeth whitening treatment take?</div>
+        <div class="faq-a">Professional laser teeth whitening takes about 60–90 minutes and you can see results immediately. The results typically last 1–2 years with proper care.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Do I need to fast before blood tests?</div>
+        <div class="faq-a">Some tests like blood glucose, lipid profile, and liver function tests require 8–12 hours fasting. Our home collection team will advise you specifically based on your test requirements.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Are your lab reports accepted by hospitals?</div>
+        <div class="faq-a">Absolutely. Our NABL-accredited lab reports are accepted at all major hospitals, government offices, visa applications, and insurance companies across India.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<section class="map-section" id="location">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag">Find Us</div>
+      <h2 class="section-title">Our <span>Location</span></h2>
+    </div>
+    <div class="map-wrap">
+      <div class="map-info">
+        <div class="map-card reveal">
+          <div class="map-card-icon">📍</div>
+          <div>
+            <h4>Address</h4>
+            <p>123, Healthcare Plaza, Near City Hospital, Sector 14, New Delhi – 110001</p>
+          </div>
+        </div>
+        <div class="map-card reveal">
+          <div class="map-card-icon">📞</div>
+          <div>
+            <h4>Phone Numbers</h4>
+            <p>+91 98765 43210<br>+91 98765 43211<br>+91 11-4567-8900</p>
+          </div>
+        </div>
+        <div class="map-card reveal">
+          <div class="map-card-icon">⏰</div>
+          <div>
+            <h4>Working Hours</h4>
+            <p>Mon–Sat: 8 AM – 8 PM<br>Sunday: 9 AM – 2 PM<br>Lab Emergency: 24×7</p>
+          </div>
+        </div>
+        <div class="map-card reveal">
+          <div class="map-card-icon">🚇</div>
+          <div>
+            <h4>How to Reach</h4>
+            <p>Nearest Metro: Sector 14 (Blue Line)<br>Bus Stop: City Hospital Gate<br>Parking available on premises</p>
+          </div>
+        </div>
+      </div>
+      <a href="https://maps.google.com" target="_blank" class="map-embed reveal">
+        <div class="map-icon">🗺️</div>
+        <p>View on Google Maps</p>
+        <small>123, Healthcare Plaza, Sector 14, New Delhi</small>
+        <div class="btn-primary" style="margin-top:10px">Get Directions →</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT FORM -->
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <div class="section-tag">Contact Us</div>
+    <h2 class="section-title">Send Us a <span style="color:var(--accent)">Message</span></h2>
+    <p class="section-sub">Have a question? We'd love to hear from you. We reply within 2 hours.</p>
+    <div class="contact-form-card reveal">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Your Name *</label>
+          <input type="text" placeholder="Full name" id="contactName">
+        </div>
+        <div class="form-group">
+          <label>Phone Number *</label>
+          <input type="tel" placeholder="+91 98765 43210" id="contactPhone">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" placeholder="your@email.com" id="contactEmail">
+      </div>
+      <div class="form-group">
+        <label>Your Message *</label>
+        <textarea placeholder="Tell us how we can help you..." id="contactMessage"></textarea>
+      </div>
+      <button class="btn-primary" onclick="submitContact()" style="width:100%;justify-content:center">Send Message ✉️</button>
+      <div class="form-success" id="contactSuccess">✅ Message sent! We'll get back to you within 2 hours.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="brand-name">LifeCare</div>
+      <div class="brand-tag">Diagnostics & Dental</div>
+      <p>Providing world-class pathology and dental services with the highest standards of accuracy, care, and compassion since 2009.</p>
+      <div class="social-links">
+        <a href="#" class="social-link">📘</a>
+        <a href="#" class="social-link">📸</a>
+        <a href="#" class="social-link">🐦</a>
+        <a href="https://wa.me/919876543210" class="social-link">💬</a>
+        <a href="#" class="social-link">▶️</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Lab Services</h4>
+      <ul>
+        <li><a href="#pathology">Blood Tests</a></li>
+        <li><a href="#pathology">Biochemistry</a></li>
+        <li><a href="#pathology">Microbiology</a></li>
+        <li><a href="#pathology">Hormone Tests</a></li>
+        <li><a href="#pathology">Cancer Markers</a></li>
+        <li><a href="#pathology">Histopathology</a></li>
+        <li><a href="#packages">Health Packages</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Dental Services</h4>
+      <ul>
+        <li><a href="#dental">Teeth Whitening</a></li>
+        <li><a href="#dental">Dental Implants</a></li>
+        <li><a href="#dental">Root Canal</a></li>
+        <li><a href="#dental">Braces & Aligners</a></li>
+        <li><a href="#dental">Smile Makeover</a></li>
+        <li><a href="#dental">Pediatric Dentistry</a></li>
+        <li><a href="#dental">Crowns & Bridges</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Working Hours</h4>
+      <div class="hours-item">Monday <span>8 AM – 8 PM</span></div>
+      <div class="hours-item">Tuesday <span>8 AM – 8 PM</span></div>
+      <div class="hours-item">Wednesday <span>8 AM – 8 PM</span></div>
+      <div class="hours-item">Thursday <span>8 AM – 8 PM</span></div>
+      <div class="hours-item">Friday <span>8 AM – 8 PM</span></div>
+      <div class="hours-item">Saturday <span>8 AM – 8 PM</span></div>
+      <div class="hours-item">Sunday <span>9 AM – 2 PM</span></div>
+      <div class="hours-item" style="color:#27ae60;font-weight:600;border-bottom:none">Lab Emergency: 24×7 🔴</div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>© 2024 LifeCare Diagnostics & Dental. All rights reserved.</div>
+    <div>
+      <a href="#">Privacy Policy</a> &nbsp;·&nbsp;
+      <a href="#">Terms of Service</a> &nbsp;·&nbsp;
+      <a href="#">Sitemap</a>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING BUTTONS (Desktop) -->
+<a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank" title="WhatsApp Chat">💬</a>
+<a href="tel:+919876543210" class="call-float" title="Call Now">📞</a>
+
+<!-- MOBILE BOTTOM BAR -->
+<div class="mobile-bar">
+  <a href="tel:+919876543210" class="call"><span>📞</span>Call</a>
+  <a href="https://wa.me/919876543210" class="whatsapp" target="_blank"><span>💬</span>WhatsApp</a>
+  <a href="#appointment" class="appt"><span>📅</span>Appointment</a>
+</div>
+
+<script>
+// Mobile Menu
+function toggleMenu() {
+  document.getElementById('mobileMenu').classList.toggle('open');
+}
+
+// FAQ Toggle
+function toggleFaq(el) {
+  const item = el.parentElement;
+  const wasOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+  if (!wasOpen) item.classList.add('open');
+}
+
+// Form Submissions
+function submitAppointment() {
+  const name = document.getElementById('apptName').value;
+  const phone = document.getElementById('apptPhone').value;
+  const service = document.getElementById('apptService').value;
+  const date = document.getElementById('apptDate').value;
+  if (!name || !phone || !service || !date) {
+    alert('Please fill in all required fields.');
+    return;
+  }
+  document.getElementById('apptSuccess').style.display = 'block';
+  setTimeout(() => document.getElementById('apptSuccess').style.display = 'none', 5000);
+}
+function submitContact() {
+  const name = document.getElementById('contactName').value;
+  const phone = document.getElementById('contactPhone').value;
+  const msg = document.getElementById('contactMessage').value;
+  if (!name || !phone || !msg) {
+    alert('Please fill in all required fields.');
+    return;
+  }
+  document.getElementById('contactSuccess').style.display = 'block';
+  setTimeout(() => document.getElementById('contactSuccess').style.display = 'none', 5000);
+}
+
+// Scroll Reveal
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('visible'), i * 80);
+      observer.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.1 });
+reveals.forEach(r => observer.observe(r));
+
+// Animated Counter
+function animateCounter(el, target) {
+  let current = 0;
+  const suffix = target >= 1000 ? '+' : (el.closest('.stat-item').querySelector('.stat-label').textContent.includes('%') ? '%' : '+');
+  const increment = Math.ceil(target / 80);
+  const timer = setInterval(() => {
+    current = Math.min(current + increment, target);
+    el.textContent = (target >= 1000 ? (current/1000).toFixed(0)+'K' : current) + suffix;
+    if (current >= target) clearInterval(timer);
+  }, 20);
+}
+
+const statsObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const el = e.target;
+      const target = parseInt(el.dataset.target);
+      animateCounter(el, target);
+      statsObs.unobserve(el);
+    }
+  });
+}, { threshold: 0.5 });
+document.querySelectorAll('.stat-num[data-target]').forEach(el => statsObs.observe(el));
+
+// Sticky nav shadow
+window.addEventListener('scroll', () => {
+  const nav = document.getElementById('navbar');
+  nav.style.boxShadow = window.scrollY > 50
+    ? '0 4px 30px rgba(0,87,184,0.12)'
+    : '0 2px 20px rgba(0,87,184,0.07)';
+});
+
+// Smooth scroll for nav links
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      const offset = 80;
+      window.scrollTo({ top: target.offsetTop - offset, behavior: 'smooth' });
+    }
+  });
+});
+</script>
+</body>
+</html>
